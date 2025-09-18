@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    background-color: rgb(175, 253, 227);
+}
+
+.container {
+    margin: 0px;
+    padding: 0px;
+    position: fixed;
+}
+
+.Content {
+    margin: 0px;
+    padding: 0px;
+    border: 10px;
+    position: fixed;
+}
+
+#search {
+    position: relative;
+    align-items: center;
+    padding: 10px 15px;
+    border: 1px solid #a9ebf7;
+    border-radius: 25px;
+    width: 25%;
+    display: inline-block;
+    margin: 0 auto;
+    background-color: rgb(214, 250, 252);
+    box-shadow: 0 0 10px black;
+    transition: box-shadow 0.3s;
+}
+
+#search:hover {
+    box-shadow: 0 0 10px black;
+}
+
+#search input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 16px;
+}
+
+#search i {
+    font-size: 10px;
+    cursor: pointer;
+    margin-right: 10px;
+    color: #666;
+}
+
+.navbar {
+    position: relative;
+    left: 100px;
+    display: inline-block;
+    text-align: left;
+}
+
+.navbar h3 {
+    font-size: 16px;
+    margin: 0;
+    color: black;
+    cursor: pointer;
+    padding: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0s ease, color 0s ease;
+}
+
+
+.navbar:hover h1 {
+    color: green;
+    border-bottom: 2px solid green;
+}
+
+.nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 10px;
+    background: #222;
+    width: 250px;
+
+    z-index: 1000;
+}
+
+.nav p {
+    margin: 0;
+    padding: 12px 15px;
+}
+
+.nav p:hover {
+    background: #333;
+}
+
+.navbar:hover .nav {
+    display: block;
+    color: black;
+}
+
+.main {
+    background-color: #b6f2f7;
+    padding: 8px 0;
+}
+
+.course {
+    list-style: none;    
+    margin: 0;
+    padding: 0;
+    display: flex;         
+    gap: 15px;             
+}
+.course li a {
+    text-decoration: none;  
+    color: rgb(10, 10, 10);          
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.course li a:hover {
+    text-decoration: underline; 
+}
